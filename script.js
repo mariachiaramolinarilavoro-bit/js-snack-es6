@@ -14,14 +14,16 @@ const bikeType = [
 let lighterBike = bikeType[0];  //Set the first bike as the lightest to use it as the initial comparison value.
 
 for (let i = 0; i < bikeType.length; i++) {
-    const bicycle = bikeType[i];    // Get the current bike from the array
+    const bicycle = bikeType[i];    //Get the current bike from the array
 
-    if (bicycle.peso < lighterBike.peso) {  // Compare the current bike’s weight with the lightest so far.
+    if (bicycle.peso < lighterBike.peso) {  //Compare the current bike’s weight with the lightest so far.
 
-        lighterBike = bicycle        // If the current bike weighs less, it becomes the new lightest bike
+        lighterBike = bicycle        //If the current bike weighs less, it becomes the new lightest bike
     }
 }
-console.log(lighterBike);
+//console.log(lighterBike);
+
+bikeEl.innerHTML = `La bici più leggera è ${lighterBike.name} e pesa ${lighterBike.peso} kg.`;  //Print on screen the bike with the lowest weight.
 
 
 /* Snack2**
