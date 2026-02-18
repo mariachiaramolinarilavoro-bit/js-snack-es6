@@ -3,6 +3,14 @@ Creare un array di oggetti:
 Ogni oggetto descriverà una bici da corsa con le seguenti proprietà: nome e peso.
 Stampare a schermo la bici con peso minore. */
 
+const bikeEl = document.getElementById('bike');
+
+const bikeType = [
+    {name: "E-bike", peso: 15},
+    {name: "Mountain bike", peso: 10},
+    {name: "City bike", peso: 8},
+    {name: "Gravel bike", peso: 5}]
+
 /* Snack2**
 Creare un array di oggetti di squadre di calcio.
 Ogni squadra avrà diverse proprietà: nome, punti fatti, falli subiti.
