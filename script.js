@@ -34,7 +34,14 @@ Generare numeri random al posto degli 0 nelle proprietà “punti” fatti e “
 Infine, creiamo un nuovo array i cui elementi contengono solo nomi e falli subiti e stampiamo tutto in console. */
 
 const footballTeams = [
-    {nome: "Napoli", punti: 0, falli: 0},
-    {nome: "Milan", punti: 0, falli: 0},
-    {nome: "Fiorentina", punti: 0, falli: 0},
-    {nome: "Real Madrid", punti: 0, falli: 0}]
+    { nome: "Napoli", punti: 0, falli: 0 },
+    { nome: "Milan", punti: 0, falli: 0 },
+    { nome: "Fiorentina", punti: 0, falli: 0 },
+    { nome: "Real Madrid", punti: 0, falli: 0 }];
+
+function numbersRandom() {
+    let randomNumber = Math.floor(Math.random() * 10) + 1;
+    return randomNumber
+}
+
+console.log(numbersRandom());
