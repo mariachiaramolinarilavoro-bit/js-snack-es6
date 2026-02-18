@@ -6,10 +6,23 @@ Stampare a schermo la bici con peso minore. */
 const bikeEl = document.getElementById('bike');
 
 const bikeType = [
-    {name: "E-bike", peso: 15},
-    {name: "Mountain bike", peso: 10},
-    {name: "City bike", peso: 8},
-    {name: "Gravel bike", peso: 5}]
+    { name: "E-bike", peso: 15 },
+    { name: "Mountain bike", peso: 10 },
+    { name: "City bike", peso: 8 },
+    { name: "Gravel bike", peso: 5 }]
+
+let lighterBike = bikeType[0];  //Set the first bike as the lightest to use it as the initial comparison value.
+
+for (let i = 0; i < bikeType.length; i++) {
+    const bicycle = bikeType[i];    // Get the current bike from the array
+
+    if (bicycle.peso < lighterBike.peso) {  // Compare the current bike’s weight with the lightest so far.
+
+        lighterBike = bicycle        // If the current bike weighs less, it becomes the new lightest bike
+    }
+}
+console.log(lighterBike);
+
 
 /* Snack2**
 Creare un array di oggetti di squadre di calcio.
